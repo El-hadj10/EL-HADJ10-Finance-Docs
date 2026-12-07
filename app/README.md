@@ -151,7 +151,7 @@ adb install -r app/build/outputs/apk/release/app-release.apk
 
 - **JDK 17 obligatoire** : le JDK 25 présent par défaut fait échouer Gradle.
 - Sortie : `EL-HADJ10-Finance/android/app/build/outputs/apk/release/app-release.apk`.
-- La copie livrée à la racine (`EL-HADJ10-Finance.apk`) est identique à cette sortie.
+- La copie livrée à la racine (`EL-HADJ10-Finance-3.0.0.apk`) est identique à cette sortie.
 - Signature : `android/keystore.properties` (identifiants) + `android/elhadj10-release.jks`
   (RSA 4096, alias `elhadj10`, validité 30 ans). **Sauvegarde ces deux fichiers** : sans eux, aucune
   mise à jour ne pourra être installée par-dessus l'app existante.
@@ -166,7 +166,7 @@ adb install -r app/build/outputs/apk/release/app-release.apk
 ## 7. Structure
 
 ```
-EL-HADJ10-Finance.apk                 APK livrée
+EL-HADJ10-Finance-3.0.0.apk           APK livrée (version courante)
 README.md                             ce document
 CHANGELOG.md                          journal des versions
 ROADMAP-v3.0.md                       plan des cotations en direct (après la 3.0)
@@ -330,6 +330,7 @@ Tableau généré automatiquement depuis les releases GitHub : `GH_TOKEN=$(gh au
 
 | Version | Publiée le (UTC) | `versionCode` | Taille de l'APK | md5 | Contenu (CHANGELOG) |
 |---|---|---|---|---|---|
+| [v3.0.0](https://github.com/El-hadj10/EL-HADJ10_Finance/releases/tag/v3.0.0) | 07/12/2026 20:56 | 30000 | 4 021 104 o | `26c141dab94e90c05f32e6238b2a2706` | Accueil de personnalisation au premier lancement en deux étapes : nom de l'utilisateur, no… |
 | [v2.4.0](https://github.com/El-hadj10/EL-HADJ10_Finance/releases/tag/v2.4.0) | 06/12/2026 16:32 | 20400 | 4 636 788 o | `3ab783a698634f206a10160385393c18` | Création d'une nouvelle tontine : nom, cotisation mensuelle en FCFA, durée de 1 à 60 mois… |
 | [v2.3.0](https://github.com/El-hadj10/EL-HADJ10_Finance/releases/tag/v2.3.0) | 06/12/2026 16:28 | 20300 | 4 635 184 o | `740c910eb135e239065574108a74a901` | Vue Tontines : ASSETOU (5e mois, démarrée en août 2026) et BINTOU (6e mois, démarrée en ju… |
 | [v2.2.0](https://github.com/El-hadj10/EL-HADJ10_Finance/releases/tag/v2.2.0) | 20/11/2026 20:01 | 20200 | 4 628 956 o | `891cce2bff7b89eab10834909a0fe24d` | Devise par position (€ ou $) : chaque ligne garde ses prix dans sa devise, et les totaux d… |
