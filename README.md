@@ -1,6 +1,6 @@
 # Documentation — EL-HADJ10 Finance
 
-Documentation de l'application Android **EL-HADJ10 Finance** (v3.1.0), tableau de bord financier
+Documentation de l'application Android **EL-HADJ10 Finance** (v3.1.1), tableau de bord financier
 personnel, 100 % hors ligne. Ce dépôt rassemble les documents de référence du projet ; le code et
 l'APK restent dans le dépôt principal `El-hadj10/EL-HADJ10_Finance`.
 
@@ -17,16 +17,22 @@ l'APK restent dans le dépôt principal `El-hadj10/EL-HADJ10_Finance`.
 
 ## Version
 
-- **3.1.0** — `versionCode 31000`, paquet `com.elhadj10.finance`
+- **3.1.1** — `versionCode 30101`, paquet `com.elhadj10.finance`, licence **MIT**
 - Personnalisation au premier lancement (nom, marque, devise personnelle, devise principale)
+- **Franc CFA garanti** (`Franc CFA (BCEAO)`, `Franc CFA (BEAC)`, symbole `FCFA`) même si le WebView ne fournit pas son libellé
+- **Écran « À propos »** : version, build, développeur, licence MIT, stockage local, liens publics
 - **Partage PDF de chaque entrée** (opération, note, position, tontine) par Mail, WhatsApp, Quick Share…
 - 158 devises ISO 4217 dans toute l'interface
 - Portefeuille multi-devises, tontines sans données préremplies
 - Bandeau, icône et écran de démarrage neutres
 - Aucune permission `INTERNET` ni stockage, aucune donnée envoyée
 
-## Vérifications de la 3.1
+## Vérifications de la 3.1.1
 
+- **Franc CFA** : présence vérifiée dans le sélecteur (`Franc CFA (BCEAO) (XOF · FCFA)` et
+  `Franc CFA (BEAC) (XAF · FCFA)`), noms explicites indépendants du moteur ;
+- **À propos** : version 3.1.1 / build 30101, développeur, licence MIT, liens et mentions de
+  confidentialité vérifiés dans un Chromium réel, mobile 390×844 sans débordement ;
 - 33 contrôles d'interface dans un Chromium réel (onboarding, devises, opérations, tontines,
   portefeuille, mobile, injection HTML, migration 2.4, absence de requête externe) ;
 - **4 PDF contrôlés** (`pdfinfo`/`pdftotext`) : opération, note, position, tontine de 60 mois sur
@@ -40,4 +46,4 @@ l'APK restent dans le dépôt principal `El-hadj10/EL-HADJ10_Finance`.
 
 ---
 
-*Documents synchronisés depuis `El-hadj10/EL-HADJ10_Finance` (commit de la version 3.1.0).*
+*Documents synchronisés depuis `El-hadj10/EL-HADJ10_Finance` (version 3.1.1). Dépôt public sous licence MIT.*
